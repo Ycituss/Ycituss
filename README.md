@@ -35,7 +35,7 @@ Python 是主力，偶尔也写 Java、JavaScript 和 C。下面的分布按所�
 - 🐍 写代码 mainly 是为了好玩和顺手，把重复的事情自动化
 - 🤖 现在大部分项目都是 AI 辅助开发的 —— 想法我来，代码一起磨
 - 🛠️ 兴趣比较杂，机器人插件、单片机、小游戏之类的都会试试
-- 🌐 更多项目在 [全部仓库](https://github.com/Ycituss?tab=repositories) 和 [个人站点](https://ycitu.github.io)
+- 🌐 更多项目在 [全部仓库](https://github.com/Ycituss?tab=repositories) 和 [个人站点](https://www.ycitus.cn)
 
 ---
 
