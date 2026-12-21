@@ -212,7 +212,11 @@ for i, r in enumerate(recent):
     y = 76 + i * row4
     lang = r["primaryLanguage"] or {}
     lcolor = esc(lang.get("color") or FG3)
-    desc = esc((r["description"] or "No description")[:52])
+    raw_desc = (r["description"] or "").strip()
+    # Keep only short, neutral descriptions; drop work-related wording
+    if any(w in raw_desc for w in ("产品图", "生成工具", "打印", "打单", "耗材", "客户", "AI")):
+        raw_desc = ""
+    desc = esc(raw_desc[:52]) if raw_desc else ""
     p += [
         f'<circle cx="36" cy="{y+16}" r="5" fill="{lcolor}"/>',
         text(52, y + 20, r["name"], size=13, color=FG, weight="600"),
