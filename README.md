@@ -2,11 +2,11 @@
 
 # 👋 Hi, I'm Ycitus
 
-**厦门 · Python 开发者 · 用代码解决真实问题**
+**开源爱好者 · 喜欢折腾各种小工具**
 
 [![followers](https://img.shields.io/github/followers/Ycituss?style=for-the-badge&label=Followers&logo=github)](https://github.com/Ycituss)
-[![stars](https://img.shields.io/github/stars/Ycituss?style=for-the-badge&label=Total%20Stars&color=orange)](https://github.com/Ycituss?tab=repositories)
-[![repos](https://img.shields.io/github/repos/Ycituss?style=for-the-badge&label=Repos&color=blue)](https://github.com/Ycituss?tab=repositories)
+[![stars](https://img.shields.io/github/stars/Ycituss?style=for-the-badge&label=Stars&color=orange)](https://github.com/Ycituss?tab=repositories)
+[![last commit](https://img.shields.io/github/last-commit/Ycituss/Ycituss?style=for-the-badge&label=Last%20Commit&color=blue)](https://github.com/Ycituss/Ycituss/commits)
 
 </div>
 
@@ -14,7 +14,7 @@
 
 ## 📊 2026 年度概览
 
-今年我把主要精力放在本地工具链和小项目上 —— 打单同步、打印场景、桌面应用，还有一些随手写的自动化脚本。下面这张图汇总了全年的提交、贡献和仓库数据。
+今年写了不少东西 —— 有正经项目，也有不少一时兴起的实验。下面这张图汇总了全年的提交、贡献和仓库数据。
 
 ![2026 stats](./profile/stats.svg)
 
@@ -26,7 +26,7 @@
 
 ## 🧰 技术栈
 
-Python 是我的主力语言，日常也会用 Java、JavaScript 和 C。下面的分布按所有仓库的代码量统计，颜色对应各语言的官方色值。
+Python 用得最多，偶尔也会写 Java、JavaScript 和 C。下面的分布按所有仓库的代码量统计，颜色对应各语言的官方色值。
 
 ![top languages](./profile/top-langs.svg)
 
@@ -34,7 +34,7 @@ Python 是我的主力语言，日常也会用 Java、JavaScript 和 C。下面�
 
 ## 🚀 最近在折腾
 
-这里列的是我最近更新过的个人项目（不含 Fork）。点进去可以看到每个项目在做什么 —— 从打印机仪表板到像素特效，跨度有点大，但都是些实际能用的东西。
+这里列的是我最近更新过的个人项目（不含 Fork）。点进去可以看到每个项目在做什么 —— 从像素特效到自动化脚本，跨度有点大，但都挺好玩的。
 
 ![recent repositories](./profile/recent-repos.svg)
 
@@ -42,10 +42,10 @@ Python 是我的主力语言，日常也会用 Java、JavaScript 和 C。下面�
 
 ## 👨‍💻 关于我
 
-- 📍 坐标厦门，写代码 mainly 是为了把重复的事情自动化
-- 🐍 主力 Python，也会写 Java / C，做过机器人插件、STM32、CNCjob 之类的东西
-- 🖨️ 比较熟悉标签/条码打印和本地打单场景，相关工具在 [XMbangliang_print](https://github.com/Ycituss/XMbangliang_print) 和 [printsync](https://github.com/Ycituss/printsync)
-- 🌐 个人站点在 [ycitu.github.io](https://ycitu.github.io)，更多项目可以看 [全部仓库](https://github.com/Ycituss?tab=repositories)
+- 🐍 主力 Python，也会写 Java / C，喜欢把重复的事情自动化
+- 🤖 平时折腾机器人插件、单片机、小游戏之类的兴趣项目
+- 🛠️ 写代码 mainly 是为了好玩和顺手，能满足自己的好奇心就很值
+- 🌐 更多项目可以看 [全部仓库](https://github.com/Ycituss?tab=repositories) 和 [个人站点](https://ycitu.github.io)
 
 ---
 
