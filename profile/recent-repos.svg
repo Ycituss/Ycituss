@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="324" viewBox="0 0 820 324">
+<rect x="0.5" y="0.5" width="819" height="323" rx="14" fill="#ffffff" stroke="#e4e4e7"/>
+<text x="22" y="34" fill="#27272a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="15" font-weight="600">Recently updated repositories</text>
+<circle cx="30" cy="68" r="5" fill="#3572A5"/>
+<text x="44" y="72" fill="#27272a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="13" font-weight="600">Ycituss</text>
+<text x="250" y="72" fill="#71717a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11">My personal repository</text>
+<text x="690" y="72" fill="#52525b" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11">★ 0</text>
+<text x="750" y="72" fill="#a1a1aa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="10">2026-12-21</text>
+<line x1="22" y1="88" x2="798" y2="88" stroke="#f4f4f5"/>
+<circle cx="30" cy="120" r="5" fill="#e34c26"/>
+<text x="44" y="124" fill="#27272a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="13" font-weight="600">printsync</text>
+<text x="250" y="124" fill="#71717a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11"></text>
+<text x="690" y="124" fill="#52525b" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11">★ 0</text>
+<text x="750" y="124" fill="#a1a1aa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="10">2026-11-16</text>
+<line x1="22" y1="140" x2="798" y2="140" stroke="#f4f4f5"/>
+<circle cx="30" cy="172" r="5" fill="#b07219"/>
+<text x="44" y="176" fill="#27272a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="13" font-weight="600">suijisetu</text>
+<text x="250" y="176" fill="#71717a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11">一个基于Mirai 2.7-M2的机器人插件，用以发送随机色图</text>
+<text x="690" y="176" fill="#52525b" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11">★ 60</text>
+<text x="750" y="176" fill="#a1a1aa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="10">2026-11-06</text>
+<line x1="22" y1="192" x2="798" y2="192" stroke="#f4f4f5"/>
+<circle cx="30" cy="224" r="5" fill="#f1e05a"/>
+<text x="44" y="228" fill="#27272a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="13" font-weight="600">Ycituss.github.io</text>
+<text x="250" y="228" fill="#71717a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11"></text>
+<text x="690" y="228" fill="#52525b" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11">★ 1</text>
+<text x="750" y="228" fill="#a1a1aa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="10">2026-09-23</text>
+<line x1="22" y1="244" x2="798" y2="244" stroke="#f4f4f5"/>
+<circle cx="30" cy="276" r="5" fill="#f1e05a"/>
+<text x="44" y="280" fill="#27272a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="13" font-weight="600">electron-react-fastapi</text>
+<text x="250" y="280" fill="#71717a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11">Electron + React + FastAPI 桌面端 AI 产品图生成工具。基于「预设提示词」或「参考图」批</text>
+<text x="690" y="280" fill="#52525b" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11">★ 0</text>
+<text x="750" y="280" fill="#a1a1aa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="10">2026-08-15</text>
+<line x1="22" y1="296" x2="798" y2="296" stroke="#f4f4f5"/>
+</svg>
