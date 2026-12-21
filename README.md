@@ -4,17 +4,15 @@
 
 **兴趣驱动的开发者 · 用代码把想法变成能用的小工具**
 
-[![followers](https://img.shields.io/github/followers/Ycituss?style=for-the-badge&label=Followers&logo=github)](https://github.com/Ycituss)
-[![stars](https://img.shields.io/github/stars/Ycituss?style=for-the-badge&label=Stars&color=orange)](https://github.com/Ycituss?tab=repositories)
-[![last commit](https://img.shields.io/github/last-commit/Ycituss/Ycituss?style=for-the-badge&label=Last%20Commit&color=blue)](https://github.com/Ycituss/Ycituss/commits)
+[![followers](https://img.shields.io/github/followers/Ycituss?style=flat&logo=github&logoColor=white&label=Followers&color=57606a)](https://github.com/Ycituss)
+[![stars](https://img.shields.io/github/stars/Ycituss?style=flat&logo=github&logoColor=white&label=Stars&color=f97316)](https://github.com/Ycituss?tab=repositories)
+[![last commit](https://img.shields.io/github/last-commit/Ycituss/Ycituss?style=flat&logo=github&logoColor=white&label=Last%20commit&color=2f80ed)](https://github.com/Ycituss/Ycituss/commits)
 
 </div>
 
 ---
 
 ## 今年做了什么？
-
-一年里的提交、贡献和仓库数据都在这里。热力图记的是每天的节奏 —— 哪几天在赶进度，哪几天在摸鱼，一眼就能看出来。
 
 ![2026 stats](./profile/stats.svg)
 
@@ -23,8 +21,6 @@
 ---
 
 ## 喜欢用什么写？
-
-Python 是主力，偶尔也写 Java、JavaScript 和 C。下面的分布按所有仓库的代码量统计，颜色对应各语言的官方色值。
 
 ![top languages](./profile/top-langs.svg)
 
