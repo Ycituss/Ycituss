@@ -1,37 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330">
-<rect x="0.5" y="0.5" width="639" height="329" rx="14" fill="#ffffff" stroke="#e4e4e7"/>
-<text x="22" y="34" fill="#27272a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="15" font-weight="600">Top languages</text>
-<text x="22" y="51" fill="#a1a1aa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="10">by bytes of code across all repositories</text>
-<text x="22" y="78" fill="#3f3f46" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">Python</text>
-<rect x="170" y="66" width="360" height="14" rx="7" fill="#f4f4f5"/>
-<rect x="170" y="66" width="151.9" height="14" rx="7" fill="#3572A5"/>
-<text x="544" y="78" fill="#71717a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11">42.2%</text>
-<text x="22" y="112" fill="#3f3f46" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">C</text>
-<rect x="170" y="100" width="360" height="14" rx="7" fill="#f4f4f5"/>
-<rect x="170" y="100" width="110.2" height="14" rx="7" fill="#555555"/>
-<text x="544" y="112" fill="#71717a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11">30.6%</text>
-<text x="22" y="146" fill="#3f3f46" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">JavaScript</text>
-<rect x="170" y="134" width="360" height="14" rx="7" fill="#f4f4f5"/>
-<rect x="170" y="134" width="48.7" height="14" rx="7" fill="#f1e05a"/>
-<text x="544" y="146" fill="#71717a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11">13.5%</text>
-<text x="22" y="180" fill="#3f3f46" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">HTML</text>
-<rect x="170" y="168" width="360" height="14" rx="7" fill="#f4f4f5"/>
-<rect x="170" y="168" width="23.0" height="14" rx="7" fill="#e34c26"/>
-<text x="544" y="180" fill="#71717a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11">6.4%</text>
-<text x="22" y="214" fill="#3f3f46" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">Tcl</text>
-<rect x="170" y="202" width="360" height="14" rx="7" fill="#f4f4f5"/>
-<rect x="170" y="202" width="9.9" height="14" rx="7" fill="#e4cc98"/>
-<text x="544" y="214" fill="#71717a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11">2.8%</text>
-<text x="22" y="248" fill="#3f3f46" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">PHP</text>
-<rect x="170" y="236" width="360" height="14" rx="7" fill="#f4f4f5"/>
-<rect x="170" y="236" width="7.7" height="14" rx="7" fill="#4F5D95"/>
-<text x="544" y="248" fill="#71717a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11">2.1%</text>
-<text x="22" y="282" fill="#3f3f46" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">Twig</text>
-<rect x="170" y="270" width="360" height="14" rx="7" fill="#f4f4f5"/>
-<rect x="170" y="270" width="6.0" height="14" rx="7" fill="#c1d026"/>
-<text x="544" y="282" fill="#71717a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11">1.3%</text>
-<text x="22" y="316" fill="#3f3f46" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">TeX</text>
-<rect x="170" y="304" width="360" height="14" rx="7" fill="#f4f4f5"/>
-<rect x="170" y="304" width="6.0" height="14" rx="7" fill="#3D6117"/>
-<text x="544" y="316" fill="#71717a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11">1.1%</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="358" viewBox="0 0 720 358">
+<rect x="0.5" y="0.5" width="719" height="357" rx="14" fill="#0d1117" stroke="#30363d"/>
+<rect x="0.5" y="14" width="4" height="330" rx="2" fill="#f97316"/>
+
+<text x="28" y="38" fill="#e6edf3" font-family="Segoe UI,Ubuntu,sans-serif" font-size="16" font-weight="600" text-anchor="start">Top languages</text><text x="28" y="58" fill="#8b949e" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11" font-weight="400" text-anchor="start">by bytes of code across all repositories</text>
+<text x="28" y="92" fill="#e6edf3" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12" font-weight="400" text-anchor="start">Python</text>
+<rect x="190" y="79" width="380" height="14" rx="7" fill="#161b22" stroke="#30363d"/>
+<rect x="190" y="79" width="160.3" height="14" rx="7" fill="#3572A5"/>
+<text x="586" y="92" fill="#8b949e" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11" font-weight="400" text-anchor="start">42.2%</text>
+<text x="28" y="128" fill="#e6edf3" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12" font-weight="400" text-anchor="start">C</text>
+<rect x="190" y="115" width="380" height="14" rx="7" fill="#161b22" stroke="#30363d"/>
+<rect x="190" y="115" width="116.3" height="14" rx="7" fill="#555555"/>
+<text x="586" y="128" fill="#8b949e" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11" font-weight="400" text-anchor="start">30.6%</text>
+<text x="28" y="164" fill="#e6edf3" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12" font-weight="400" text-anchor="start">JavaScript</text>
+<rect x="190" y="151" width="380" height="14" rx="7" fill="#161b22" stroke="#30363d"/>
+<rect x="190" y="151" width="51.4" height="14" rx="7" fill="#f1e05a"/>
+<text x="586" y="164" fill="#8b949e" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11" font-weight="400" text-anchor="start">13.5%</text>
+<text x="28" y="200" fill="#e6edf3" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12" font-weight="400" text-anchor="start">HTML</text>
+<rect x="190" y="187" width="380" height="14" rx="7" fill="#161b22" stroke="#30363d"/>
+<rect x="190" y="187" width="24.3" height="14" rx="7" fill="#e34c26"/>
+<text x="586" y="200" fill="#8b949e" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11" font-weight="400" text-anchor="start">6.4%</text>
+<text x="28" y="236" fill="#e6edf3" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12" font-weight="400" text-anchor="start">Tcl</text>
+<rect x="190" y="223" width="380" height="14" rx="7" fill="#161b22" stroke="#30363d"/>
+<rect x="190" y="223" width="10.5" height="14" rx="7" fill="#e4cc98"/>
+<text x="586" y="236" fill="#8b949e" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11" font-weight="400" text-anchor="start">2.8%</text>
+<text x="28" y="272" fill="#e6edf3" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12" font-weight="400" text-anchor="start">PHP</text>
+<rect x="190" y="259" width="380" height="14" rx="7" fill="#161b22" stroke="#30363d"/>
+<rect x="190" y="259" width="8.2" height="14" rx="7" fill="#4F5D95"/>
+<text x="586" y="272" fill="#8b949e" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11" font-weight="400" text-anchor="start">2.1%</text>
+<text x="28" y="308" fill="#e6edf3" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12" font-weight="400" text-anchor="start">Twig</text>
+<rect x="190" y="295" width="380" height="14" rx="7" fill="#161b22" stroke="#30363d"/>
+<rect x="190" y="295" width="6.0" height="14" rx="7" fill="#c1d026"/>
+<text x="586" y="308" fill="#8b949e" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11" font-weight="400" text-anchor="start">1.3%</text>
+<text x="28" y="344" fill="#e6edf3" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12" font-weight="400" text-anchor="start">TeX</text>
+<rect x="190" y="331" width="380" height="14" rx="7" fill="#161b22" stroke="#30363d"/>
+<rect x="190" y="331" width="6.0" height="14" rx="7" fill="#3D6117"/>
+<text x="586" y="344" fill="#8b949e" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11" font-weight="400" text-anchor="start">1.1%</text>
 </svg>
