@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Ycitus
 
-**开源爱好者 · 喜欢折腾各种小工具**
+**兴趣驱动的开发者 · 用代码把想法变成能用的小工具**
 
 [![followers](https://img.shields.io/github/followers/Ycituss?style=for-the-badge&label=Followers&logo=github)](https://github.com/Ycituss)
 [![stars](https://img.shields.io/github/stars/Ycituss?style=for-the-badge&label=Stars&color=orange)](https://github.com/Ycituss?tab=repositories)
@@ -12,40 +12,30 @@
 
 ---
 
-## 📊 2026 年度概览
+## 今年做了什么？
 
-今年写了不少东西 —— 有正经项目，也有不少一时兴起的实验。下面这张图汇总了全年的提交、贡献和仓库数据。
+一年里的提交、贡献和仓库数据都在这里。热力图记的是每天的节奏 —— 哪几天在赶进度，哪几天在摸鱼，一眼就能看出来。
 
 ![2026 stats](./profile/stats.svg)
-
-贡献热力图记录了这一年的节奏：哪几天在赶进度，哪几天在摸鱼，一眼就能看出来。
 
 ![contribution heatmap](./profile/heatmap.svg)
 
 ---
 
-## 🧰 技术栈
+## 喜欢用什么写？
 
-Python 用得最多，偶尔也会写 Java、JavaScript 和 C。下面的分布按所有仓库的代码量统计，颜色对应各语言的官方色值。
+Python 是主力，偶尔也写 Java、JavaScript 和 C。下面的分布按所有仓库的代码量统计，颜色对应各语言的官方色值。
 
 ![top languages](./profile/top-langs.svg)
 
 ---
 
-## 🚀 最近在折腾
+## 关于我
 
-这里列的是我最近更新过的个人项目（不含 Fork）。点进去可以看到每个项目在做什么 —— 从像素特效到自动化脚本，跨度有点大，但都挺好玩的。
-
-![recent repositories](./profile/recent-repos.svg)
-
----
-
-## 👨‍💻 关于我
-
-- 🐍 主力 Python，也会写 Java / C，喜欢把重复的事情自动化
-- 🤖 平时折腾机器人插件、单片机、小游戏之类的兴趣项目
-- 🛠️ 写代码 mainly 是为了好玩和顺手，能满足自己的好奇心就很值
-- 🌐 更多项目可以看 [全部仓库](https://github.com/Ycituss?tab=repositories) 和 [个人站点](https://ycitu.github.io)
+- 🐍 写代码 mainly 是为了好玩和顺手，把重复的事情自动化
+- 🤖 现在大部分项目都是 AI 辅助开发的 —— 想法我来，代码一起磨
+- 🛠️ 兴趣比较杂，机器人插件、单片机、小游戏之类的都会试试
+- 🌐 更多项目在 [全部仓库](https://github.com/Ycituss?tab=repositories) 和 [个人站点](https://ycitu.github.io)
 
 ---
 
