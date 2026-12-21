@@ -1,18 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="128" viewBox="0 0 500 128">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#e96443"/>
-      <stop offset="100%" stop-color="#904e95"/>
-    </linearGradient>
-  </defs>
-  <rect x="0.5" y="0.5" width="499" height="127" rx="6" fill="url(#bg)" stroke="#d4d4d4"/>
-  <text x="20" y="30" fill="#fff" font-family="Segoe UI,Ubuntu,sans-serif" font-size="14" font-weight="600">Ycituss's GitHub stats (last year)</text>
-  <text x="20" y="78" fill="#fff" font-family="Segoe UI,Ubuntu,sans-serif" font-size="26" font-weight="700">36</text>
-  <text x="20" y="102" fill="#f0e6ee" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">Commits</text>
-  <text x="140" y="78" fill="#fff" font-family="Segoe UI,Ubuntu,sans-serif" font-size="26" font-weight="700">73</text>
-  <text x="140" y="102" fill="#f0e6ee" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">Stars</text>
-  <text x="260" y="78" fill="#fff" font-family="Segoe UI,Ubuntu,sans-serif" font-size="26" font-weight="700">3</text>
-  <text x="260" y="102" fill="#f0e6ee" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">Followers</text>
-  <text x="380" y="78" fill="#fff" font-family="Segoe UI,Ubuntu,sans-serif" font-size="26" font-weight="700">26</text>
-  <text x="380" y="102" fill="#f0e6ee" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">Repos</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#1b1f2a"/>
+<stop offset="55%" stop-color="#23283a"/>
+<stop offset="100%" stop-color="#2d2140"/>
+</linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#f97316"/>
+<stop offset="100%" stop-color="#fb923c"/>
+</linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="879" height="299" rx="14" fill="url(#bg)" stroke="#3a3f52"/>
+<rect x="0.5" y="0.5" width="6" height="299" rx="3" fill="url(#accent)"/>
+<text x="30" y="46" fill="#fafafa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="21" font-weight="700">2026 in review</text>
+<text x="30" y="70" fill="#a1a1aa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">@Ycituss · GitHub activity overview</text>
+<rect x="30" y="90" width="264" height="84" rx="9" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.08"/>
+<text x="48" y="124" fill="#fafafa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="28" font-weight="700">40</text>
+<text x="48" y="148" fill="#a1a1aa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">Commits</text>
+<rect x="300" y="90" width="264" height="84" rx="9" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.08"/>
+<text x="318" y="124" fill="#fafafa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="28" font-weight="700">44</text>
+<text x="318" y="148" fill="#a1a1aa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">Contributions</text>
+<rect x="570" y="90" width="264" height="84" rx="9" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.08"/>
+<text x="588" y="124" fill="#fafafa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="28" font-weight="700">73</text>
+<text x="588" y="148" fill="#a1a1aa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">Stars</text>
+<rect x="30" y="182" width="264" height="84" rx="9" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.08"/>
+<text x="48" y="216" fill="#fafafa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="28" font-weight="700">26</text>
+<text x="48" y="240" fill="#a1a1aa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">Repos</text>
+<rect x="300" y="182" width="264" height="84" rx="9" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.08"/>
+<text x="318" y="216" fill="#fafafa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="28" font-weight="700">3</text>
+<text x="318" y="240" fill="#a1a1aa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">Followers</text>
+<rect x="570" y="182" width="264" height="84" rx="9" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.08"/>
+<text x="588" y="216" fill="#fafafa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="28" font-weight="700">1</text>
+<text x="588" y="240" fill="#a1a1aa" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">Following</text>
+<text x="30" y="274" fill="#71717a" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11">Overview · all-time stars &amp; repos / 2026 commit &amp; contribution counts</text>
 </svg>
