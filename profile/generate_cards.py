@@ -203,37 +203,11 @@ for i, (name, info) in enumerate(top):
 p.append('</svg>')
 langs_svg = "\n".join(p) + "\n"
 
-# ---------- Card 4: recent repositories ----------
-recent = [r for r in repos if not r["isFork"]][:5]
-W4, row4 = 860, 56
-H4 = 72 + len(recent) * row4
-p = [frame(W4, H4), header("Recently updated repositories", "my active projects, newest first")]
-for i, r in enumerate(recent):
-    y = 76 + i * row4
-    lang = r["primaryLanguage"] or {}
-    lcolor = esc(lang.get("color") or FG3)
-    raw_desc = (r["description"] or "").strip()
-    # Keep only short, neutral descriptions; drop work-related wording
-    if any(w in raw_desc for w in ("产品图", "生成工具", "打印", "打单", "耗材", "客户", "AI")):
-        raw_desc = ""
-    desc = esc(raw_desc[:52]) if raw_desc else ""
-    p += [
-        f'<circle cx="36" cy="{y+16}" r="5" fill="{lcolor}"/>',
-        text(52, y + 20, r["name"], size=13, color=FG, weight="600"),
-        text(260, y + 20, desc, size=11, color=FG2),
-        text(W4 - 150, y + 20, f"★ {r['stargazers']['totalCount']}", size=11, color=FG2),
-        text(W4 - 28, y + 20, r["updatedAt"][:10], size=10, color=FG3, anchor="end"),
-        f'<line x1="28" y1="{y+38}" x2="{W4-28}" y2="{y+38}" stroke="{BORDER}"/>',
-    ]
-p.append('</svg>')
-repos_svg = "\n".join(p) + "\n"
-
 OUT.mkdir(parents=True, exist_ok=True)
 files = {
     "stats.svg": stats_svg,
     "heatmap.svg": heatmap_svg,
     "top-langs.svg": langs_svg,
-    "recent-repos.svg": repos_svg,
 }
 for name, content in files.items():
     (OUT / name).write_text(content, encoding="utf-8")
