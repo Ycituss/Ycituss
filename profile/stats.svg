@@ -1,15 +1,18 @@
-
-    <svg width="576.5"  height="120" viewBox="0 0 576.5 120" fill="30,e96443,904e95" xmlns="http://www.w3.org/2000/svg">
-    <style>
-    .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #fff }
-    .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #fff }
-    .gray { fill: #858585 }
-    </style>
-    <rect x="0.5" y="0.5" width="575.5" height="99%" rx="4.5" fill="30,e96443,904e95" stroke="#e4e2e2"/>
-    <text x="25" y="45" class="text">Something went wrong!</text>
-    <text data-testid="message" x="25" y="55" class="text small">
-      <tspan x="25" dy="18">Downtime due to GitHub API rate limiting</tspan>
-      <tspan x="25" dy="18" class="gray">You can deploy own instance or wait until public will be no longer limited</tspan>
-    </text>
-    </svg>
-  
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="128" viewBox="0 0 500 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e96443"/>
+      <stop offset="100%" stop-color="#904e95"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="499" height="127" rx="6" fill="url(#bg)" stroke="#d4d4d4"/>
+  <text x="20" y="30" fill="#fff" font-family="Segoe UI,Ubuntu,sans-serif" font-size="14" font-weight="600">Ycituss's GitHub stats (last year)</text>
+  <text x="20" y="78" fill="#fff" font-family="Segoe UI,Ubuntu,sans-serif" font-size="26" font-weight="700">36</text>
+  <text x="20" y="102" fill="#f0e6ee" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">Commits</text>
+  <text x="140" y="78" fill="#fff" font-family="Segoe UI,Ubuntu,sans-serif" font-size="26" font-weight="700">73</text>
+  <text x="140" y="102" fill="#f0e6ee" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">Stars</text>
+  <text x="260" y="78" fill="#fff" font-family="Segoe UI,Ubuntu,sans-serif" font-size="26" font-weight="700">3</text>
+  <text x="260" y="102" fill="#f0e6ee" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">Followers</text>
+  <text x="380" y="78" fill="#fff" font-family="Segoe UI,Ubuntu,sans-serif" font-size="26" font-weight="700">26</text>
+  <text x="380" y="102" fill="#f0e6ee" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12">Repos</text>
+</svg>
